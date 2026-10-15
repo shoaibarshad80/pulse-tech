@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<!-- Security Headers -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' https:; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com data:; img-src 'self' https: data: blob:; connect-src 'self' https:; media-src 'self' https:; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self';" />
+<meta http-equiv="X-Content-Type-Options" content="nosniff" />
+<meta http-equiv="X-Frame-Options" content="DENY" />
+<meta http-equiv="X-XSS-Protection" content="1; mode=block" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=()" />
+<meta name="format-detection" content="telephone=no" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preconnect" href="https://images.unsplash.com" />
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+<meta name="description" content="Shop premium smartwatches, wireless earbuds, power banks, chargers, phone cases & tech accessories. Free shipping over PKR 5,000. Genuine products, fast delivery across Pakistan." />
+<meta name="keywords" content="smartwatch, earbuds, power bank, charger, phone case, tech accessories, Pakistan, PulseTech, wireless earbuds, bluetooth speaker, USB cable, screen protector, VR headset, gaming accessories" />
+<meta name="author" content="PulseTech" />
+<meta name="robots" content="index, follow" />
+<meta name="language" content="English" />
+<meta name="revisit-after" content="7 days" />
+<link rel="canonical" href="https://pulsetech.pk/index.html" />
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://pulsetech.pk/index.html" />
+<meta property="og:title" content="PulseTech — Smart Tech, Smarter Living | Mobile Accessories & Smart Watches" />
+<meta property="og:description" content="Shop premium smartwatches, wireless earbuds, power banks, chargers, phone cases & tech accessories. Free shipping over PKR 5,000. Genuine products, fast delivery across Pakistan." />
+<meta property="og:image" content="https://pulsetech.pk/Assets/hero-bg-custom.png" />
+<meta property="og:site_name" content="PulseTech" />
+<meta property="og:locale" content="en_US" />
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:url" content="https://pulsetech.pk/index.html" />
+<meta name="twitter:title" content="PulseTech — Smart Tech, Smarter Living | Mobile Accessories & Smart Watches" />
+<meta name="twitter:description" content="Shop premium smartwatches, wireless earbuds, power banks, chargers, phone cases & tech accessories. Free shipping over PKR 5,000. Genuine products, fast delivery across Pakistan." />
+<meta name="twitter:image" content="https://pulsetech.pk/Assets/hero-bg-custom.png" />
+<meta name="twitter:site" content="@pulsetech" />
+
+<!-- Performance hints -->
+<link rel="dns-prefetch" href="https://images.unsplash.com" />
+<link rel="dns-prefetch" href="https://cdnjs.cloudflare.com" />
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>PulseTech — Smart Tech, Smarter Living | Mobile Accessories & Smart Watches</title>
+<link rel="stylesheet" href="css/style.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "PulseTech",
+  "url": "https://pulsetech.pk",
+  "logo": "https://pulsetech.pk/Assets/hero-bg-custom.png",
+  "description": "Premium mobile accessories and smart wearables retailer in Pakistan.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "123 Tech Plaza",
+    "addressLocality": "Karachi",
+    "addressCountry": "PK"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+92-300-1234567",
+    "contactType": "customer service",
+    "email": "support@pulsetech.pk",
+    "availableLanguage": ["English", "Urdu"]
+  },
+  "sameAs": [
+    "https://facebook.com/pulsetech",
+    "https://instagram.com/pulsetech",
+    "https://tiktok.com/@pulsetech"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "OnlineStore",
+  "name": "PulseTech",
+  "url": "https://pulsetech.pk",
+  "description": "Shop premium smartwatches, earbuds, chargers, power banks & tech accessories.",
+  "currenciesAccepted": "PKR",
+  "paymentAccepted": "Cash on Delivery, Easypaisa"
+}
+</script>
+<link rel="preload" as="image" href="Assets/hero-bg-custom.png" />
+</head>
+<body>
+<!-- Page Loader -->
+<div class="page-loader" id="pageLoader">
+  <div class="page-loader-logo">Pulse<span>Tech</span></div>
+  <div class="page-loader-spinner"></div>
+</div>
+<!-- Scroll Progress Bar -->
+<div class="scroll-progress-bar" id="scrollProgressBar"></div>
+
+<!-- Moving headline bar (marquee) — customizable from admin -->
+<div class="headline-bar hidden" id="headlineBar">
+  <div class="headline-track" id="headlineTrack"></div>
+</div>
+ 
+
+<!-- ══════════════════════════════
+     NAVBAR
+══════════════════════════════ -->
+<nav class="navbar" id="navbar">
+  <a href="index.html" class="nav-logo">Pulse<span>Tech</span></a>
+
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="shop.html">Shop</a></li>
+    <li><a href="deals.html">Deals</a></li>
+    <li><a href="#about-section" class="smooth-link">About</a></li>
+    <li><a href="#contact-section" class="smooth-link">Contact</a></li>
+  </ul>
+
+  <div class="nav-right">
+    <div class="nav-search-wrap">
+      <form class="nav-search-form" action="search.html" method="get" role="search" aria-label="Site search">
+        <i class="fas fa-search nav-search-icon"></i>
+        <input class="nav-search-input" type="search" name="q" placeholder="Search styles…" autocomplete="off" spellcheck="false" aria-label="Search" />
+        <button type="submit" class="nav-search-submit" aria-label="Go"><i class="fas fa-arrow-right"></i></button>
+      </form>
+    </div>
+    <div class="nav-icons">
+      <a href="search.html" class="nav-icon-btn" aria-label="Search"><i class="fas fa-search"></i></a>
+      <a href="track-order.html" class="nav-icon-btn" aria-label="Track Order" title="Track Order"><i class="fas fa-box"></i><span class="orders-count-badge" style="display:none;"></span></a>
+      <a href="wishlist.html" class="nav-icon-btn wishlist-icon" aria-label="Wishlist">
+        <i class="fas fa-heart"></i>
+        <span class="wishlist-count">0</span>
+      </a>
+      <a href="cart.html" class="nav-icon-btn cart-icon" aria-label="Cart">
+        <i class="fas fa-shopping-bag"></i>
+        <span class="cart-count">0</span>
+      </a>
+    </div>
+    <div class="hamburger" aria-label="Menu"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <form class="mobile-menu-search" action="search.html" method="get" role="search">
+    <i class="fas fa-search"></i>
+    <input type="search" name="q" placeholder="Search styles…" autocomplete="off" />
+  </form>
+  <a href="index.html" class="active"><i class="fas fa-home"></i> Home</a>
+  <a href="shop.html"><i class="fas fa-store"></i> Shop</a>
+  <a href="deals.html"><i class="fas fa-bolt"></i> Deals</a>
+  <a href="#about-section" class="smooth-link"><i class="fas fa-info-circle"></i> About</a>
+  <a href="#contact-section" class="smooth-link"><i class="fas fa-envelope"></i> Contact</a>
+  <a href="track-order.html"><i class="fas fa-box"></i> Track Order</a>
+  <a href="wishlist.html"><i class="fas fa-heart"></i> Wishlist</a>
+  <a href="cart.html"><i class="fas fa-shopping-bag"></i> Cart</a>
+  <a href="search.html"><i class="fas fa-search"></i> Search</a>
+</div>
+
+<!-- ══════════════════════════════
+     HERO — Modern v3
+══════════════════════════════ -->
+<section class="hero" id="home">
+  <img src="Assets/hero-bg-custom.png" class="hero-bg-img" fetchpriority="high" alt="PulseTech Tech Accessories" />
+  <div class="hero-overlay"></div>
+  <div class="hero-content-wrap">
+    <div class="hero-badge-row">
+      <span class="hero-pill"><i class="fas fa-bolt"></i> New Tech 2026</span>
+      <span class="hero-pill hero-pill--ghost"><i class="fas fa-truck"></i> Free Shipping</span>
+    </div>
+    <h1 class="hero-title">
+      <span class="hero-title-line">Smart Tech</span>
+      <span class="hero-title-line hero-title-line--accent">For Smarter Living</span>
+    </h1>
+    <p class="hero-desc">Premium smartwatches, earbuds, chargers & accessories — curated for performance, crafted for style.</p>
+    <div class="hero-btns">
+      <a href="shop.html" class="btn-primary"><i class="fas fa-arrow-right"></i> SHOP GADGETS</a>
+      <a href="deals.html" class="btn-outline btn-outline--light"><i class="fas fa-fire"></i> HOT DEALS</a>
+    </div>
+    <div class="hero-stats-row">
+      <div class="hero-stat"><strong>53+</strong><span>Products</span></div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat"><strong>50K+</strong><span>Customers</span></div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat"><strong>4.9<i class="fas fa-star"></i></strong><span>Rating</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════
+     BENEFITS STRIP
+══════════════════════════════ -->
+<section class="benefits-strip">
+  <div class="container">
+    <div class="benefits-grid">
+      <div class="benefit-item">
+        <div class="benefit-icon"><i class="fas fa-truck"></i></div>
+        <div class="benefit-text"><strong>Free Shipping</strong><span>On orders over PKR 5,000</span></div>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-icon"><i class="fas fa-shield-alt"></i></div>
+        <div class="benefit-text"><strong>Secure Payment</strong><span>100% secure checkout</span></div>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-icon"><i class="fas fa-undo-alt"></i></div>
+        <div class="benefit-text"><strong>Easy Returns</strong><span>7-day return policy</span></div>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-icon"><i class="fas fa-headset"></i></div>
+        <div class="benefit-text"><strong>24/7 Support</strong><span>Always here to help</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════
+     SHOP BY CATEGORY
+══════════════════════════════ -->
+<section class="categories" id="categories">
+  <div class="container">
+    <p class="section-tag" style="text-align:center;">Curated For You</p>
+    <h2 class="section-title fade-in">SHOP BY CATEGORY</h2>
+    <p class="section-subtitle fade-in">Find your perfect tech gear in our curated collections</p>
+    <div class="categories-grid" style="grid-template-columns: repeat(4,1fr); gap: 18px;">
+      <div class="category-card fade-in">
+        <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=600&q=80" alt="Smart Watches" />
+        <div class="category-overlay">
+          <div class="category-name">SMART WATCHES</div>
+          <a href="shop.html?cat=smart-watches" class="category-link">Explore Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="category-card fade-in">
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80" alt="Headphones" />
+        <div class="category-overlay">
+          <div class="category-name">HEADPHONES</div>
+          <a href="shop.html?cat=headphones-earbuds" class="category-link">Explore Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="category-card fade-in">
+        <img src="https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=600&q=80" alt="Power Banks" />
+        <div class="category-overlay">
+          <div class="category-name">POWER BANKS</div>
+          <a href="shop.html?cat=power-banks" class="category-link">Explore Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="category-card fade-in">
+        <img src="https://images.unsplash.com/photo-1601593346740-925612772716?auto=format&fit=crop&w=600&q=80" alt="Phone Cases" />
+        <div class="category-overlay">
+          <div class="category-name">PHONE CASES</div>
+          <a href="shop.html?cat=phone-cases" class="category-link">Explore Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="category-card fade-in">
+        <img src="https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=600&q=80" alt="Chargers" />
+        <div class="category-overlay">
+          <div class="category-name">CHARGERS</div>
+          <a href="shop.html?cat=chargers" class="category-link">Explore Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="category-card fade-in">
+        <img src="https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=600&q=80" alt="Cables" />
+        <div class="category-overlay">
+          <div class="category-name">CABLES & ADAPTERS</div>
+          <a href="shop.html?cat=cables" class="category-link">Explore Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="category-card fade-in">
+        <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=600&q=80" alt="Computer Accessories" />
+        <div class="category-overlay">
+          <div class="category-name">COMPUTER ACCESSORIES</div>
+          <a href="shop.html?cat=computer-accessories" class="category-link">Explore Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="category-card fade-in">
+        <img src="https://images.unsplash.com/photo-1622979135225-d2ba269cf1ac?auto=format&fit=crop&w=600&q=80" alt="VR & Gaming" />
+        <div class="category-overlay">
+          <div class="category-name">VR & GAMING</div>
+          <a href="shop.html?cat=vr-gaming" class="category-link">Explore Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════
+     NEW COLLECTION – 15 products
+══════════════════════════════ -->
+<section class="new-collection" id="collection">
+  <div class="container">
+    <p class="section-tag" style="text-align:center;">Fresh Arrivals</p>
+    <h2 class="section-title fade-in">NEW COLLECTION</h2>
+    <div class="collection-tabs fade-in">
+      <button class="tab-btn active" data-tab="all">All</button>
+      <button class="tab-btn" data-tab="smart-watches">Smart Watches</button>
+      <button class="tab-btn" data-tab="headphones-earbuds">Headphones</button>
+      <button class="tab-btn" data-tab="power-banks">Power Banks</button>
+      <button class="tab-btn" data-tab="chargers">Chargers</button>
+      <button class="tab-btn" data-tab="cables">Cables</button>
+      <button class="tab-btn" data-tab="computer-accessories">Computer</button>
+      <button class="tab-btn" data-tab="vr-gaming">VR & Gaming</button>
+    </div>
+    <div class="products-grid">
+    </div>
+    <div class="view-all-wrap fade-in">
+      <a href="shop.html" class="btn-outline-dark">VIEW ALL PRODUCTS <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════
+     SUMMER BANNER
+══════════════════════════════ -->
+<section class="summer-banner fade-in">
+  <img src="Assets/hero-bg-custom.png" alt="Tech Sale" />
+  <div class="summer-overlay">
+    <p class="summer-tag">Limited Time Offer</p>
+    <h2 class="summer-title">MEGA TECH SALE 2026</h2>
+    <p class="summer-sub">UP TO 40% OFF</p>
+    <a href="shop.html" class="summer-btn">SHOP NOW</a>
+  </div>
+</section>
+
+<!-- ══════════════════════════════
+     ABOUT SECTION
+══════════════════════════════ -->
+<section class="about-landing" id="about-section">
+  <div class="container">
+    <div class="about-landing-grid">
+      <div class="about-landing-img fade-in">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=85" alt="PulseTech tech lab" />
+        <div class="about-img-badge">
+          <span class="badge-num">5+</span>
+          <span class="badge-text">Years of Innovation</span>
+        </div>
+      </div>
+      <div class="about-landing-content fade-in">
+        <p class="section-tag">Our Story</p>
+        <h2 class="about-landing-title">Tech That Empowers<br>Your Day</h2>
+        <p class="about-landing-desc">PulseTech was born from a passion for making smart technology accessible to everyone. Founded in 2020, we curate the best mobile accessories and wearables — testing every product ourselves so you get only the good stuff, at prices that make sense.</p>
+        <div class="about-stats">
+          <div class="about-stat-item"><span class="stat-num">50K+</span><span class="stat-label">Happy Customers</span></div>
+          <div class="about-stat-item"><span class="stat-num">200+</span><span class="stat-label">Tech Products</span></div>
+          <div class="about-stat-item"><span class="stat-num">30+</span><span class="stat-label">Countries Served</span></div>
+        </div>
+        <div class="about-landing-values">
+          <div class="about-value-card"><div class="av-icon"><i class="fas fa-gem"></i></div><div class="av-text"><strong>Premium Quality</strong><span>Tested, trusted, top-tier</span></div></div>
+          <div class="about-value-card"><div class="av-icon"><i class="fas fa-leaf"></i></div><div class="av-text"><strong>Smart Innovation</strong><span>Latest tech, future-ready</span></div></div>
+          <div class="about-value-card"><div class="av-icon"><i class="fas fa-star"></i></div><div class="av-text"><strong>Fast Delivery</strong><span>Next-day across Pakistan</span></div></div>
+          <div class="about-value-card"><div class="av-icon"><i class="fas fa-heart"></i></div><div class="av-text"><strong>Real Support</strong><span>Humans, not chatbots</span></div></div>
+        </div>
+        <a href="shop.html" class="btn-primary">EXPLORE COLLECTION</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════
+     TESTIMONIALS
+══════════════════════════════ -->
+<section class="testimonials">
+  <div class="container">
+    <p class="section-tag" style="text-align:center;">Happy Clients</p>
+    <h2 class="section-title fade-in">WHAT OUR CUSTOMERS SAY</h2>
+    <p class="section-subtitle fade-in">Real stories from real women</p>
+    <div class="testimonials-grid">
+      <div class="testimonial-card fade-in">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"Amazing quality and fast delivery. The smartwatch I ordered exceeded my expectations — premium feel at a fair price."</p>
+        <div class="testimonial-author-row"><div class="t-avatar">E</div><div class="testimonial-author">Emily R.</div></div>
+      </div>
+      <div class="testimonial-card fade-in">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"My go-to tech store! Genuine products, accurate descriptions, and customer service that actually responds. Highly recommend."</p>
+        <div class="testimonial-author-row"><div class="t-avatar">S</div><div class="testimonial-author">Sophie L.</div></div>
+      </div>
+      <div class="testimonial-card fade-in">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"Fast delivery and excellent service. I've been shopping here for a year now — every order has been smooth and on time."</p>
+        <div class="testimonial-author-row"><div class="t-avatar">O</div><div class="testimonial-author">Olivia M.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════
+     CONTACT SECTION
+══════════════════════════════ -->
+<section class="contact-landing" id="contact-section">
+  <div class="contact-bg" style="background-image: url('Assets/contact-bg-custom.png');"></div>
+  <div class="contact-bg-overlay"></div>
+  <div class="contact-form-center fade-in">
+    <div class="contact-form-card">
+      <p class="section-tag" style="text-align:center; color:var(--rose);">Get In Touch</p>
+      <h2 class="contact-card-title">CONTACT US</h2>
+      <p class="contact-card-sub">We'd love to hear from you. Fill out the form and we'll reply within 24 hours.</p>
+      <form class="contact-form">
+        <div class="contact-form-row">
+          <div class="contact-form-group">
+            <label>Your Name</label>
+            <input type="text" placeholder="e.g. Sarah Johnson" required />
+          </div>
+          <div class="contact-form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="you@email.com" required />
+          </div>
+        </div>
+        <div class="contact-form-group">
+          <label>Subject</label>
+          <input type="text" placeholder="How can we help?" />
+        </div>
+        <div class="contact-form-group">
+          <label>Message</label>
+          <textarea placeholder="Tell us everything..."></textarea>
+        </div>
+        <button type="submit" class="contact-submit-btn">
+          <i class="fas fa-paper-plane"></i> SEND MESSAGE
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════
+     FEATURES BAR
+══════════════════════════════ -->
+<section class="features-bar fade-in">
+  <div class="container">
+    <div class="features-grid">
+      <div class="feature-item"><div class="feature-icon"><i class="fas fa-truck"></i></div><div><div class="feature-title">FREE SHIPPING</div><div class="feature-desc">On orders over PKR 5,000</div></div></div>
+      <div class="feature-item"><div class="feature-icon"><i class="fas fa-undo-alt"></i></div><div><div class="feature-title">EASY RETURNS</div><div class="feature-desc">7-day return policy</div></div></div>
+      <div class="feature-item"><div class="feature-icon"><i class="fas fa-lock"></i></div><div><div class="feature-title">SECURE PAYMENT</div><div class="feature-desc">100% secure checkout</div></div></div>
+      <div class="feature-item"><div class="feature-icon"><i class="fas fa-headset"></i></div><div><div class="feature-title">SUPPORT 24/7</div><div class="feature-desc">We're here to help</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════
+     FOOTER – warm cream theme
+══════════════════════════════ -->
+<footer class="site-footer">
+  <!-- Newsletter -->
+  <div class="footer-newsletter">
+    <div class="container">
+      <div class="newsletter-inner">
+        <div class="newsletter-text">
+          <h4>Stay In The Loop</h4>
+          <p>Get the latest tech drops, exclusive deals & gadget reviews in your inbox.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main -->
+  <div class="footer-main">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-col footer-brand">
+          <a href="index.html" class="footer-logo">Pulse<span>Tech</span></a>
+          <p class="footer-brand-desc">Smart tech for smarter living. Curated mobile accessories and wearables for people who demand more from their devices.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-accordion-header" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open');">
+              <span class="footer-col-title">Quick Links</span>
+              <i class="fas fa-chevron-down footer-accordion-chevron"></i>
+            </div>
+            <div class="footer-accordion-body"><ul class="footer-links">
+            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+            <li><a href="shop.html"><i class="fas fa-chevron-right"></i> Shop All</a></li>
+            <li><a href="#about-section" class="smooth-link"><i class="fas fa-chevron-right"></i> About Us</a></li>
+            <li><a href="#contact-section" class="smooth-link"><i class="fas fa-chevron-right"></i> Contact</a></li>
+            <li><a href="cart.html"><i class="fas fa-chevron-right"></i> Shopping Cart</a></li>
+          </ul></div>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-accordion-header" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open');">
+              <span class="footer-col-title">Categories</span>
+              <i class="fas fa-chevron-down footer-accordion-chevron"></i>
+            </div>
+            <div class="footer-accordion-body"><ul class="footer-links">
+            <li><a href="shop.html"><i class="fas fa-chevron-right"></i> Smart Watches</a></li>
+            <li><a href="shop.html"><i class="fas fa-chevron-right"></i> Earbuds</a></li>
+            <li><a href="shop.html"><i class="fas fa-chevron-right"></i> Power Banks</a></li>
+            <li><a href="shop.html"><i class="fas fa-chevron-right"></i> Phone Cases</a></li>
+            <li><a href="shop.html"><i class="fas fa-chevron-right"></i> Chargers</a></li>
+            <li><a href="shop.html"><i class="fas fa-chevron-right"></i> Bluetooth Speakers</a></li>
+          </ul></div>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-accordion-header" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open');">
+              <span class="footer-col-title">Help &amp; Info</span>
+              <i class="fas fa-chevron-down footer-accordion-chevron"></i>
+            </div>
+            <div class="footer-accordion-body"><ul class="footer-links">
+            <li><a href="#"><i class="fas fa-chevron-right"></i> Size Guide</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right"></i> Shipping Info</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right"></i> Returns &amp; Exchanges</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right"></i> Track Your Order</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right"></i> Privacy Policy</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right"></i> Terms of Service</a></li>
+          </ul></div>
+        </div>
+
+        <div class="footer-col">
+          <h5 class="footer-col-title">Contact Us</h5>
+          <ul class="footer-contact-list">
+            <li><span class="fc-icon"><i class="fas fa-map-marker-alt"></i></span><span>123 Tech Plaza,<br>Karachi, Pakistan</span></li>
+            <li><span class="fc-icon"><i class="fas fa-phone-alt"></i></span><span>+92 300 1234567</span></li>
+            <li><span class="fc-icon"><i class="fas fa-envelope"></i></span><span>support@pulsetech.pk</span></li>
+            <li><span class="fc-icon"><i class="fas fa-clock"></i></span><span>Mon – Fri: 9am – 6pm</span></li>
+          </ul>
+          <div class="footer-payments">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Mastercard-logo.svg/48px-Mastercard-logo.svg.png" alt="Mastercard" />
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Visa_Inc._logo.svg/64px-Visa_Inc._logo.svg.png" alt="Visa" />
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/PayPal.svg/64px-PayPal.svg.png" alt="PayPal" />
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom bar -->
+  <div class="footer-bottom">
+    <div class="container">
+      <div class="footer-bottom-inner">
+        <div class="footer-copy-wrap">
+            <p class="footer-copy">© 2026 <strong>PulseTech</strong>. All Rights Reserved.</p>
+            <p class="footer-tagline">Powered by innovation. Built for you.</p>
+          </div>
+        <div class="footer-bottom-links">
+          <a href="admin.html" style="opacity:0.65;font-size:0.72rem;"><i class="fas fa-lock" style="font-size:0.6rem;"></i> Admin</a>
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+<button class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+<script src="js/store.js"></script>
+<script src="js/script.js"></script>
+
+<script>
+(function() {
+  function initHeadline() {
+    if (!window.LuxeStore) return;
+    var s = LuxeStore.getSettings();
+    var bar = document.getElementById('headlineBar');
+    var track = document.getElementById('headlineTrack');
+    if (!bar || !track) return;
+    if (!s.headlineEnabled) { bar.classList.add('hidden'); return; }
+    bar.classList.remove('hidden');
+    bar.style.background = s.headlineBg || '#2d2d2d';
+    bar.style.color = s.headlineColor || '#ffffff';
+    bar.style.setProperty('--headline-speed', (s.headlineSpeed || 30) + 's');
+    var text = (s.headlineText || '').trim();
+    if (!text) { bar.classList.add('hidden'); return; }
+    /* Duplicate the text 3x for seamless scrolling */
+    track.textContent = text + ' ' + text + ' ' + text;
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initHeadline);
+  } else {
+    initHeadline();
+  }
+})();
+</script>
+
+
+<script>
+/* Page Loader — hide after page loads */
+window.addEventListener('load', function() {
+  setTimeout(function() {
+    var loader = document.getElementById('pageLoader');
+    if (loader) loader.classList.add('hidden');
+  }, 300);
+});
+/* Fallback: hide loader after 2.5s even if load doesn't fire */
+setTimeout(function() {
+  var loader = document.getElementById('pageLoader');
+  if (loader) loader.classList.add('hidden');
+}, 2500);
+
+/* Scroll Progress Bar */
+(function() {
+  var bar = document.getElementById('scrollProgressBar');
+  if (!bar) return;
+  function updateProgress() {
+    var scrollTop = window.scrollY || document.documentElement.scrollTop;
+    var scrollHeight = document.documentElement.scrollHeight - window.innerHeight;
+    var progress = scrollHeight > 0 ? (scrollTop / scrollHeight) * 100 : 0;
+    bar.style.width = Math.min(progress, 100) + '%';
+  }
+  window.addEventListener('scroll', updateProgress, { passive: true });
+  updateProgress();
+})();
+
+/* Image lazy load with fade-in */
+(function() {
+  function markLoaded(img) {
+    img.setAttribute('data-loaded', 'true');
+    img.classList.add('loaded');
+  }
+  document.querySelectorAll('img').forEach(function(img) {
+    if (img.complete && img.naturalWidth > 0) {
+      markLoaded(img);
+    } else {
+      img.addEventListener('load', function() { markLoaded(img); }, { once: true });
+      img.addEventListener('error', function() { markLoaded(img); }, { once: true });
+    }
+  });
+})();
+</script>
+
+</body>
+</html>

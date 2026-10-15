@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<!-- Security Headers -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' https:; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com data:; img-src 'self' https: data: blob:; connect-src 'self' https:; media-src 'self' https:; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self';" />
+<meta http-equiv="X-Content-Type-Options" content="nosniff" />
+<meta http-equiv="X-Frame-Options" content="DENY" />
+<meta http-equiv="X-XSS-Protection" content="1; mode=block" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=()" />
+<meta name="format-detection" content="telephone=no" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preconnect" href="https://images.unsplash.com" />
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+<meta name="description" content="Review your selected tech products and proceed to checkout. Free shipping on orders over PKR 5,000." />
+<meta name="keywords" content="smartwatch, earbuds, power bank, charger, phone case, tech accessories, Pakistan, PulseTech, wireless earbuds, bluetooth speaker, USB cable, screen protector, VR headset, gaming accessories" />
+<meta name="author" content="PulseTech" />
+<meta name="robots" content="index, follow" />
+<meta name="language" content="English" />
+<meta name="revisit-after" content="7 days" />
+<link rel="canonical" href="https://pulsetech.pk/cart.html" />
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://pulsetech.pk/cart.html" />
+<meta property="og:title" content="Shopping Cart | PulseTech" />
+<meta property="og:description" content="Review your selected tech products and proceed to checkout. Free shipping on orders over PKR 5,000." />
+<meta property="og:image" content="https://pulsetech.pk/Assets/hero-bg-custom.png" />
+<meta property="og:site_name" content="PulseTech" />
+<meta property="og:locale" content="en_US" />
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:url" content="https://pulsetech.pk/cart.html" />
+<meta name="twitter:title" content="Shopping Cart | PulseTech" />
+<meta name="twitter:description" content="Review your selected tech products and proceed to checkout. Free shipping on orders over PKR 5,000." />
+<meta name="twitter:image" content="https://pulsetech.pk/Assets/hero-bg-custom.png" />
+<meta name="twitter:site" content="@pulsetech" />
+
+<!-- Performance hints -->
+<link rel="dns-prefetch" href="https://images.unsplash.com" />
+<link rel="dns-prefetch" href="https://cdnjs.cloudflare.com" />
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Shopping Cart | PulseTech</title>
+<link rel="stylesheet" href="css/style.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+<!-- Page Loader -->
+<div class="page-loader" id="pageLoader">
+  <div class="page-loader-logo">Pulse<span>Tech</span></div>
+  <div class="page-loader-spinner"></div>
+</div>
+<!-- Scroll Progress Bar -->
+<div class="scroll-progress-bar" id="scrollProgressBar"></div>
+
+<!-- Moving headline bar (marquee) — customizable from admin -->
+<div class="headline-bar hidden" id="headlineBar">
+  <div class="headline-track" id="headlineTrack"></div>
+</div>
+
+
+<!-- ── NAVBAR ── -->
+<nav class="navbar" id="navbar">
+  <a href="index.html" class="nav-logo">Pulse<span>Tech</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="shop.html">Shop</a></li>
+    <li><a href="deals.html">Deals</a></li>
+    <li><a href="index.html#about-section">About</a></li>
+    <li><a href="index.html#contact-section">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="nav-search-wrap">
+      <form class="nav-search-form" action="search.html" method="get" role="search" aria-label="Site search">
+        <i class="fas fa-search nav-search-icon"></i>
+        <input class="nav-search-input" type="search" name="q" placeholder="Search styles…" autocomplete="off" spellcheck="false" aria-label="Search" />
+        <button type="submit" class="nav-search-submit" aria-label="Go"><i class="fas fa-arrow-right"></i></button>
+      </form>
+    </div>
+    <div class="nav-icons">
+      <a href="search.html" class="nav-icon-btn" aria-label="Search"><i class="fas fa-search"></i></a>
+      <a href="track-order.html" class="nav-icon-btn" aria-label="Track Order" title="Track Order"><i class="fas fa-box"></i><span class="orders-count-badge" style="display:none;"></span></a>
+      <a href="wishlist.html" class="nav-icon-btn wishlist-icon" aria-label="Wishlist">
+        <i class="fas fa-heart"></i><span class="wishlist-count">0</span>
+      </a>
+      <a href="cart.html" class="nav-icon-btn cart-icon active-page" aria-label="Cart">
+        <i class="fas fa-shopping-bag"></i><span class="cart-count">0</span>
+      </a>
+    </div>
+    <div class="hamburger" aria-label="Menu"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <form class="mobile-menu-search" action="search.html" method="get" role="search">
+    <i class="fas fa-search"></i>
+    <input type="search" name="q" placeholder="Search styles…" autocomplete="off" />
+  </form>
+  <a href="index.html"><i class="fas fa-home"></i> Home</a>
+  <a href="shop.html"><i class="fas fa-store"></i> Shop</a>
+  <a href="deals.html"><i class="fas fa-bolt"></i> Deals</a>
+  <a href="index.html#about-section"><i class="fas fa-info-circle"></i> About</a>
+  <a href="index.html#contact-section"><i class="fas fa-envelope"></i> Contact</a>
+  <a href="track-order.html"><i class="fas fa-box"></i> Track Order</a>
+  <a href="wishlist.html"><i class="fas fa-heart"></i> Wishlist</a>
+  <a href="cart.html" class="active"><i class="fas fa-shopping-bag"></i> Cart</a>
+</div>
+
+<!-- ── PAGE BANNER ── -->
+<div class="page-banner-simple">
+  <div class="breadcrumb">
+    <a href="index.html">Home</a>
+    <i class="fas fa-chevron-right"></i>
+    <span>Shopping Cart</span>
+  </div>
+  <h1>Shopping Cart</h1>
+</div>
+
+<!-- ── CART SECTION ── -->
+<section class="cart-section">
+  <div class="container">
+    <div class="cart-layout" id="cart-layout">
+      <!-- filled by JS -->
+    </div>
+    <div class="cart-empty hidden" id="cart-empty">
+      <div class="empty-icon"><i class="fas fa-shopping-bag"></i></div>
+      <h3>Your cart is empty</h3>
+      <p>Looks like you haven't added anything yet.</p>
+      <a href="shop.html" class="btn-primary" style="margin-top:16px; display:inline-block;">START SHOPPING</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer class="site-footer">
+  <div class="footer-newsletter"><div class="container"><div class="newsletter-inner">
+    <div class="newsletter-text"><h4>Subscribe to Our Newsletter</h4><p>Get the latest trends, offers &amp; style inspiration delivered to your inbox.</p></div>
+  </div></div></div>
+  <div class="footer-main"><div class="container"><div class="footer-grid">
+    <div class="footer-col footer-brand">
+      <a href="index.html" class="footer-logo">Pulse<span>Tech</span></a>
+      <p class="footer-brand-desc">Smart tech for smarter living. Curated mobile accessories and wearables for people who demand more from their devices.</p>
+      <div class="footer-socials">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+    <div class="footer-col"><div class="footer-accordion-header" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open');">
+              <span class="footer-col-title">Quick Links</span>
+              <i class="fas fa-chevron-down footer-accordion-chevron"></i>
+            </div>
+            <div class="footer-accordion-body"><ul class="footer-links">
+      <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+      <li><a href="shop.html"><i class="fas fa-chevron-right"></i> Shop All</a></li>
+      <li><a href="index.html#about-section"><i class="fas fa-chevron-right"></i> About Us</a></li>
+      <li><a href="index.html#contact-section"><i class="fas fa-chevron-right"></i> Contact</a></li>
+      <li><a href="wishlist.html"><i class="fas fa-chevron-right"></i> Wishlist</a></li>
+      <li><a href="cart.html"><i class="fas fa-chevron-right"></i> Cart</a></li>
+    </ul></div></div>
+    <div class="footer-col"><div class="footer-accordion-header" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open');">
+              <span class="footer-col-title">Categories</span>
+              <i class="fas fa-chevron-down footer-accordion-chevron"></i>
+            </div>
+            <div class="footer-accordion-body"><ul class="footer-links">
+      <li><a href="shop.html?cat=smart-watches"><i class="fas fa-chevron-right"></i> Smart Watches</a></li>
+      <li><a href="shop.html?cat=headphones-earbuds"><i class="fas fa-chevron-right"></i> Headphones</a></li>
+      <li><a href="shop.html?cat=power-banks"><i class="fas fa-chevron-right"></i> Power Banks</a></li>
+      <li><a href="shop.html?cat=phone-cases"><i class="fas fa-chevron-right"></i> Phone Cases</a></li>
+      <li><a href="shop.html?cat=chargers"><i class="fas fa-chevron-right"></i> Chargers</a></li>
+      <li><a href="shop.html?cat=cables"><i class="fas fa-chevron-right"></i> Cables &amp; Adapters</a></li>
+    </ul></div></div>
+    <div class="footer-col"><div class="footer-accordion-header" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open');">
+              <span class="footer-col-title">Help &amp; Info</span>
+              <i class="fas fa-chevron-down footer-accordion-chevron"></i>
+            </div>
+            <div class="footer-accordion-body"><ul class="footer-links">
+      <li><a href="#"><i class="fas fa-chevron-right"></i> Size Guide</a></li>
+      <li><a href="#"><i class="fas fa-chevron-right"></i> Shipping Info</a></li>
+      <li><a href="#"><i class="fas fa-chevron-right"></i> Returns &amp; Exchanges</a></li>
+      <li><a href="#"><i class="fas fa-chevron-right"></i> Track Your Order</a></li>
+      <li><a href="#"><i class="fas fa-chevron-right"></i> Privacy Policy</a></li>
+      <li><a href="#"><i class="fas fa-chevron-right"></i> Terms of Service</a></li>
+    </ul></div></div>
+    <div class="footer-col"><h5 class="footer-col-title">Contact Us</h5>
+      <ul class="footer-contact-list">
+        <li><span class="fc-icon"><i class="fas fa-map-marker-alt"></i></span><span>123 Tech Plaza,<br>Karachi, Pakistan</span></li>
+        <li><span class="fc-icon"><i class="fas fa-phone-alt"></i></span><span>+92 300 1234567</span></li>
+        <li><span class="fc-icon"><i class="fas fa-envelope"></i></span><span>support@pulsetech.pk</span></li>
+        <li><span class="fc-icon"><i class="fas fa-clock"></i></span><span>Mon – Fri: 9:00am – 6:00pm</span></li>
+      </ul>
+      <div class="footer-payments">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Mastercard-logo.svg/48px-Mastercard-logo.svg.png" alt="Mastercard" />
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Visa_Inc._logo.svg/64px-Visa_Inc._logo.svg.png" alt="Visa" />
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/PayPal.svg/64px-PayPal.svg.png" alt="PayPal" />
+      </div>
+    </div>
+  </div></div></div>
+  <div class="footer-bottom"><div class="container"><div class="footer-bottom-inner">
+    <div class="footer-copy-wrap">
+            <p class="footer-copy">© 2026 <strong>PulseTech</strong>. All Rights Reserved.</p>
+            <p class="footer-tagline">Powered by innovation. Built for you.</p>
+          </div>
+    <div class="footer-bottom-links"><a href="admin.html" style="opacity:0.65;font-size:0.72rem;"><i class="fas fa-lock" style="font-size:0.6rem;"></i> Admin</a><a href="#">Privacy Policy</a><a href="#">Terms of Service</a><a href="#">Cookie Policy</a></div>
+  </div></div></div>
+</footer>
+
+<div class="toast" id="toast"></div>
+<button class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+<script src="js/store.js"></script>
+<script src="js/script.js"></script>
+<script src="js/cart.js"></script>
+
+<script>
+(function() {
+  function initHeadline() {
+    if (!window.LuxeStore) return;
+    var s = LuxeStore.getSettings();
+    var bar = document.getElementById('headlineBar');
+    var track = document.getElementById('headlineTrack');
+    if (!bar || !track) return;
+    if (!s.headlineEnabled) { bar.classList.add('hidden'); return; }
+    bar.classList.remove('hidden');
+    bar.style.background = s.headlineBg || '#2d2d2d';
+    bar.style.color = s.headlineColor || '#ffffff';
+    bar.style.setProperty('--headline-speed', (s.headlineSpeed || 30) + 's');
+    var text = (s.headlineText || '').trim();
+    if (!text) { bar.classList.add('hidden'); return; }
+    /* Duplicate the text 3x for seamless scrolling */
+    track.textContent = text + ' ' + text + ' ' + text;
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initHeadline);
+  } else {
+    initHeadline();
+  }
+})();
+</script>
+
+
+<script>
+/* Page Loader — hide after page loads */
+window.addEventListener('load', function() {
+  setTimeout(function() {
+    var loader = document.getElementById('pageLoader');
+    if (loader) loader.classList.add('hidden');
+  }, 300);
+});
+/* Fallback: hide loader after 2.5s even if load doesn't fire */
+setTimeout(function() {
+  var loader = document.getElementById('pageLoader');
+  if (loader) loader.classList.add('hidden');
+}, 2500);
+
+/* Scroll Progress Bar */
+(function() {
+  var bar = document.getElementById('scrollProgressBar');
+  if (!bar) return;
+  function updateProgress() {
+    var scrollTop = window.scrollY || document.documentElement.scrollTop;
+    var scrollHeight = document.documentElement.scrollHeight - window.innerHeight;
+    var progress = scrollHeight > 0 ? (scrollTop / scrollHeight) * 100 : 0;
+    bar.style.width = Math.min(progress, 100) + '%';
+  }
+  window.addEventListener('scroll', updateProgress, { passive: true });
+  updateProgress();
+})();
+
+/* Image lazy load with fade-in */
+(function() {
+  function markLoaded(img) {
+    img.setAttribute('data-loaded', 'true');
+    img.classList.add('loaded');
+  }
+  document.querySelectorAll('img').forEach(function(img) {
+    if (img.complete && img.naturalWidth > 0) {
+      markLoaded(img);
+    } else {
+      img.addEventListener('load', function() { markLoaded(img); }, { once: true });
+      img.addEventListener('error', function() { markLoaded(img); }, { once: true });
+    }
+  });
+})();
+</script>
+
+</body>
+</html>
