@@ -1,5 +1,7 @@
 # PulseTech — Smart Tech, Smarter Living
 
+![Language](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![Platform](https://img.shields.io/badge/platform-Web-24292F?logo=project&logoColor=white) ![Stars](https://img.shields.io/github/stars/shoaibarshad80/pulse-tech?style=social) ![Last%20Commit](https://img.shields.io/github/last-commit/shoaibarshad80/pulse-tech/main?label=last%20commit)
+
 > Premium mobile accessories & smart wearables e-commerce storefront (static site).
 
 PulseTech is a Pakistan-based tech accessories storefront selling smartwatches, headphones/earbuds, power banks, chargers, phone cases, cables, computer accessories, and VR/gaming gear. This repository contains the complete front-end — pure HTML, CSS, and vanilla JavaScript — with no build step required.
@@ -194,3 +196,9 @@ Proprietary — © PulseTech. All rights reserved.
 ## Author
 
 **shabii804** — [github.com/shabii804](https://github.com/shabii804)
+
+---
+
+⭐ **Found this project useful? Give it a star — it really helps!**
+
+Connect: [GitHub](https://github.com/shoaibarshad80) · [Portfolio](https://shoaibarshad-seven.vercel.app) · [LinkedIn](https://linkedin.com/in/shoaib-arshad-24200339b)
